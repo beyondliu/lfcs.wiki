@@ -2,7 +2,7 @@
 
 [Life Framework applied to Computer Science](/beyondliu/lfcs/wiki/Life-Framework-applied-to-Computer-Science)
 
-[Life Framework applied to Computer Science](/beyondliu/lfcs/wiki/Life-Framework-applied-to-Computer-Science)
+[Life Framework applied to Education](/beyondliu/lfcs/wiki/Life-Framework-applied-to-Education)
 
 [Life Framework applied to Management](/beyondliu/lfcs/wiki/Life-Framework-applied-to-Management)
 
