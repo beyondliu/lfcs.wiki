@@ -1,4 +1,4 @@
-[Life Framework](/beyondliu/lfcs/wiki/Life-Framework)
+[Theory of Life Framework](http://www.opensourcelearning.org/theory-life-framework/)
 
 [Life Framework applied to Computer Science](/beyondliu/lfcs/wiki/Life-Framework-applied-to-Computer-Science)
 
