@@ -26,7 +26,7 @@ Why, you might ask, do we need to look at CS or Programming in this way? Are we 
 
 1. Another reason that bringing in the concept of Life Center is very important for the development of  CS/Programming is that, as CA said, we need to bring back human feelings in our construction of our world. CA is talking about architecture. In the world of building software, we also need this. Software probably has become the most important infrastructure of our current world. The problems of architecture CA presented in Nature of Order also exist in the software world. It is safe to say that even our humanity hinges on whether we can successfully bring back our sense our feelings to building of our world. You need the strong feel when you model life centers and when you compose life centers together to make a bigger life center or make a life system. You need to sense the context, how the life centers are going to be used, what are the strong centers? Do you need to make them into layers? How many life centers on each layer? Do you need to employ multiple similar life centers? How to make a life system that is more of life, like responding to more needs, such as meeting the needs of different users or simply being able to respond when you have billions of users. Think of how you can use your feels when you model a domain with relational database schema, or model it with objects in OOP, when you compose those objects together to make a bigger system. Weak feels make bad decisions bad code. In the western tradition, we have long been frightened to bring our feels in to our science or engineering work. They are too subjective, aren’t they? However, as CA eloquently elaborated in Nature of Order, the subjectivity is actually objective. Asked correctly, 99% of people will point to the same painting as one that is more beautiful of the two presented. Our subjectivity can be objective. Actually the objectivity in our various scientific theories isn’t that objective as well. They are also from our minds, based on the particular way we perceive the universe. Excluding subjectivity completely out of our exploration of the universe and out of building our world had caused serious problems around the wold. If we look deeper, we can actually see it is the root of the crisis we are in today. You think I must be exaggerating here. Bear along. After you finish this essay, you can think about this again. And in this essay, I am going to show how the feel of life center is actually a very powerful tool we need to employ. 
 
-1. Nowadays as software becoming more and more universal in everything we have in our daily lives, more and more people find the needs of learning software programming, even to just learn a bit in order to understand better of world around. For example, more children in various countries are required to learn of software programming. For adults, people from other professionals day by day find more needs to know more of software programming. And in recent years, we see various programming languages trying to expand their female programmers. For example, rails girls, django girls. Python author Guido advocated quite a lot for this. How we teach programming to these people? We need a broader language. We can not teach programming like we used to do in CS department of universities, strictly from machine perspectives. We need to make it simpler, make it across. We need to use a language that can relate to their experiences in other fields. Life Center can unite all fields. We human beings are recognizing and working with life  centers every day. We can perceive every field of walks in term of life centers. And CS is essentially about knowledge of Life Center. It models life centers, it programs life centers. What you learned in CS as science of life centers can be of tremendous help to other fields. So education wise, using the concept of Life Center has very important meaning for CS.
+1. Nowadays as software becoming more and more universal in everything we have in our daily lives, more and more people find the needs of learning software programming, even to just learn a bit in order to understand better of world around. For example, more children in various countries are required to learn of software programming. For adults, people from other professionals day by day find more needs to know more of software programming. And in recent years, we see various programming languages trying to expand their female programmers. For example, rails girls, django girls. Python author Guido advocated quite a lot for this. How we teach programming to these people? We need a broader language. We can not teach programming like we used to do in CS department of universities, strictly from machine perspectives. We need to make it simpler, make it across. We need to use a language that can relate to their experiences in other fields. Life Center can unite all fields. We human beings are recognizing and working with life centers every day. We can perceive every field of walks in term of life centers. And CS is essentially about knowledge of Life Center. It models life centers, it programs life centers. What you learned in CS as science of life centers can be of tremendous help to other fields. So education wise, using the concept of Life Center has very important meaning for CS.
 
     We are not creating more jargon. Instead, by using the concept of Life Center, we try to bring people out of traps of jargon. There are way too many theory and methodologies in this world. For example, you can find many education theories or management theories. Within the CS/Programming, you can find many software engineering methodologies. Even you narrow down to Agile Programming methodologies, there are so many varieties that people don’t know how to apply them. Some people are trapped by words and used jargon beautifully. Some even use jargon to intimidate other people. However, they don’t see connection deep within things and cannot absorb and apply knowledge freely. With Life Center and with your strong feel of Life Center, you will be able to break all these jargon and become free. Hope you find this attracting. 
 
@@ -540,7 +540,93 @@ If we understand software programming as a process of creating life (it interact
 
 First of all, is there a need for the software you are trying to build? You are creating a life, so there there should be reasons for its existence. This might remind you how people try to find their meanings of life. Everyone wants to feel a sense of purpose, don’t they? If we want to build a software that has a high degree of life, it should be useful to many people, in many situations. 
 
+
 # Case Analysis
 
 
-### 
+### Memcached:
+
+Slab_class, slab, chunk. Different life centers for data of different sizes. Repetition of life centers (slabs and chunks)
+
+
+### HDFS:
+
+In blocks. When writing, write to two other machines as well, achieve duplicated copies. 
+
+When reading, concurrent read of many blocks of a file, using MapReduce. 
+
+NameNode and DataNode
+
+NameNode has just one instance, is like a virtual layer on top of DataNode, managing DataNodes, using load balancing to assign a datanode for the client to write
+
+
+### HBase
+
+on top of HDFS
+
+HRegionServer, HRegion, HFile. 
+
+HMaster as a coordination/management layer: has info of HRegion (key ranges, on HRegionServer). Availability of HMaster: duplicated copies, managed by zookeeper, consensus to select a master. 
+
+
+### HBase vs Cassandra
+
+
+### Java Memory Model:
+
+
+# Agile Programming and Lean Practice, the evolution of life centers
+
+
+#### **Rapid Prototyping**
+
+
+#### **Refactoring**
+
+
+#### **Telling good stories**
+
+
+#### **The process of creating life**
+
+Versioning
+
+Branching
+
+CI
+
+A/B 
+
+Identify life. Iterative process to bring about life.
+
+
+# Life Centers in Knowledge Engine
+
+Knowledge Engine is essentially software about consciousness. It is a digitization of human consciousness. With the right digitization of human consciousness, we shall see revolutionary change not only in learning, teaching and knowledge management, but also in anything that is heavily involved with human consciousness, such as project management, time management, CRM, and so on.
+
+So for consciousness software, we might need an abstraction layer that is higher than the basic data structure, or even higher than the models of OO, relational or nosql. Short snippets instead are used to be the basic units our software is built upon. Tags with namespace can be used to program logics including various ways of rendering.
+
+A graph displayed like a tree by allowing storing a copy of a node in multiple places, which might be how consciousness works. The node is referenced but mind displays and accesses it like a tree.
+
+Human mind might be specially tuned toward tree like structure, at least it is easier to hold in memory and reason about.
+
+Microservices is intended to be the programming paradigm that we use to program with services of snippets, tags, and so on.
+
+For more details, please read [Microservices Architecture Design for Knowledge Engine](https://keepwork.com/leonliu/knowledgeengine/ms)
+
+
+# Reading List
+
+Prototype-based programming: [https://en.wikipedia.org/wiki/Prototype-based_programming](https://en.wikipedia.org/wiki/Prototype-based_programming)
+
+The Art of Computer Programming: [https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming](https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming)
+
+Gödel, Escher, Bach: An Eternal Golden Braid: [https://www.amazon.com/G%C3%B6del-Escher-Bach-Eternal-Golden/dp/0465026567](https://www.amazon.com/G%C3%B6del-Escher-Bach-Eternal-Golden/dp/0465026567)
+
+Wolfram Language: [https://en.wikipedia.org/wiki/Wolfram_Language](https://en.wikipedia.org/wiki/Wolfram_Language)
+
+A New Kind of Science: [http://www.wolframscience.com/nks/](http://www.wolframscience.com/nks/)
+
+Agent-oriented programming: [https://en.wikipedia.org/wiki/Agent-oriented_programming](https://en.wikipedia.org/wiki/Agent-oriented_programming)
+
+大型网络技术架构: [https://book.douban.com/subject/25723064/](https://book.douban.com/subject/25723064/)
