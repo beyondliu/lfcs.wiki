@@ -321,7 +321,7 @@ Measurement: system load, memory, cpu, i/o (disk, network) ; monitoring
 
 If performance cannot be maintained, you then need to split life centers, so you can add more machines (thus more horsepower) into the system (layering, partitioning, then utilizing repetition). Or with more and better life centers, you can be better at coordinating activities to achieve concurrency (coroutine), or if you have more copies of data or cpu, you can do parallel write/read or computation. 
 
-Or you can reduce the external pressure by: reducing the requests (better life centers, combine files...); reducing the distance (cache); reduce computation (cache), or reduce waiting time (faster interaction among life centers: async), reduce data in transmission (compression, reduce cookie), reduce generating and destroying of life centers (pool, jvm gc--reduce full gc), reduce layers (no data conversion)
+Or you can reduce the external pressure by: reducing the requests (better life centers, combine files..., less layers for interaction); reducing the distance (cache, layering for distance); reduce computation (cache, layering for computation), or reduce waiting time (faster interaction among life centers: async), reduce data in transmission (compression, reduce cookie), reduce generating and destroying of life centers (pool, jvm gc--reduce full gc), reduce layers (no data conversion)
 
 Sometimes performance goes against scalability. So for simple system, no need to split into many layers or many life centers. Maybe one machine and a simple architecture already meet the needs and is the fastest.
 
