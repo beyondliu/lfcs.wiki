@@ -217,7 +217,7 @@ Make stronger and more independent centers: Non blocking and async
 
 Message queue: within the same process, or among different processes or machines. Message itself becomes a center, together with the queue.
 
-The whole system more available, faster response, and able to handle concurrent requests
+The whole system more available, faster response, and able to handle concurrent requests. (De-coupling among running centers)
 
 Async, event-driven at language level and framework or server level 
 
